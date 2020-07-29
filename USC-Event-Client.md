@@ -9,7 +9,7 @@ There are two reasons to use the event client:
 Other than that this client functions as a normal USC client
 
 ## Setup
-USC-ec runs just as the normal USC client runs, you can copy and rename the `usc-game.exe` into your main usc directory (for example name it `usc-event.exe`)
+USC-ec runs just as the normal USC client runs, you can just copy `usc-event.exe` into your main usc directory
 
 If you are streaming the client, make sure to copy the `PlaybackDefault` skin as well.
 
